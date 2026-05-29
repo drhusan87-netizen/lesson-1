@@ -1,0 +1,40 @@
+.a10{
+    width: 570px;
+    height: 390px;
+    background-color: gray;
+    position: absolute;
+}
+.a1{
+    width: 150px;
+    height: 150px;
+    background-color: red;
+}
+.a2{
+    width: 150px;
+    height: 150px;
+    background-color:blue;
+    position: absolute;
+    right: 0px;
+    top: 0;
+}
+.a3{
+    width: 150px;
+    height: 150px;
+    background-color:green;
+    position: absolute;
+    right: 0px;
+    bottom: 0;
+}
+.a4{
+    width: 150px;
+    height: 150px;
+    background-color:greenyellow;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+
+     
+}
+
+

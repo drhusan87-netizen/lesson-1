@@ -1,0 +1,70 @@
+ /* .box1 {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  position: absolute;
+  left: 20px;
+  z-index: 1;
+}
+.box2 {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+  position: absolute;
+  left: 50px;
+  z-index: 2;
+}
+.box3 {
+  width: 200px;
+  height: 200px;
+  background-color: yellow;
+  position:absolute;
+  left: 80px;
+  z-index: 3;
+} 
+ Z-index => qatlamlarni boshqarish uchun position xususiyati bolsagina ishlaydi
+
+[22.05.2026 15:30] Hamidullo: body {
+  padding: 50px;
+}
+
+
+.card {
+  width: 200px;
+  height: auto;
+  border: solid 2px black;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.card:hover {
+  background-color: #000000;
+  color: white;
+}
+
+.card:active {
+  background-color: black;
+  color: white;
+}
+
+
+    psevdoclass || psevdoelement
+    1.psevdoclass (:)
+        1. hover
+        2. active
+    2.psevdoelement (::)
+        1. before
+        2. after
+
+h1::after {
+  content: "🥹";
+  width: 50px;
+  height: 45px;
+  background-color: #808080;
+  position: absolute;
+}
+
+h1::before {
+  content: "✅";
+} */
